@@ -1,0 +1,40 @@
+{
+  "source_of_truth": "Bridge AI Summit 2026 Background 07.zip",
+  "comment_guide": "Bridge AI Summit 2026 KV comment 01.pdf",
+  "note": "All legacy assets were removed. Web assets are copied/renamed from the new ZIP only.",
+  "asset_map": {
+    "hero-cover.png": "Bridge AI Summit 2026 Background 07.png",
+    "logo-top.png": "Bridge AI Summit 2026 Logo 02.png",
+    "logo-footer.png": "Bridge AI Summit 2026 Logo 02-2.png",
+    "icon-strip.png": "Bridge AI Summit 2026 Ornament 11.png",
+    "qr.png": "Bridge AI Summit 2026 QR Code.png",
+    "photo-care.png": "Bridge AI Summit 2026 Photo (1).png",
+    "photo-lab.png": "Bridge AI Summit 2026 Photo (4).png",
+    "photo-capsule.png": "Bridge AI Summit 2026 Photo (3).png",
+    "photo-scan.png": "Bridge AI Summit 2026 Photo (5).png",
+    "photo-ai.png": "Bridge AI Summit 2026 Photo (7).png",
+    "photo-hand.png": "Bridge AI Summit 2026 Photo (6).png",
+    "photo-brain.png": "Bridge AI Summit 2026 Photo (2).png",
+    "photo-sea.jpg": "Bridge AI Summit 2026 Photo (7).jpg",
+    "sponsor-01.png": "Bridge AI Summit 2026 Sponsor 01 copy.png",
+    "sponsor-02.png": "Bridge AI Summit 2026 Sponsor 02 copy.png",
+    "sponsor-03.png": "Bridge AI Summit 2026 Sponsor 04 copy.png",
+    "sponsor-04.png": "Bridge AI Summit 2026 Sponsor 03 copy.png",
+    "network.png": "Bridge AI Summit 2026 Ornament 15.png",
+    "dna.png": "Bridge AI Summit 2026 Ornament 13.png",
+    "wave.png": "Bridge AI Summit 2026 Ornament 14.png",
+    "curve-blue.png": "Bridge AI Summit 2026 Ornament 08.png",
+    "curve-peach.png": "Bridge AI Summit 2026 Ornament 06.png",
+    "curve-navy.png": "Bridge AI Summit 2026 Ornament 01.png",
+    "curve-rose.png": "Bridge AI Summit 2026 Ornament 05.png",
+    "curve-silver.png": "Bridge AI Summit 2026 Ornament 09.png"
+  },
+  "palette": {
+    "navy": "#011023",
+    "blue": "#7E9BBF",
+    "rose": "#AA6469",
+    "cream": "#FFE1A0",
+    "peach": "#FCAF97",
+    "silver": "#E6E6E6"
+  }
+}
